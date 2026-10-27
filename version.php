@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_oc_seasonal_animations';
 $plugin->name = 'oncampus GmbH, Seasonal Animations';
-$plugin->version = 2026062002;
+$plugin->version = 2026102700;  // 5.3
 $plugin->requires = 2024100700;
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release   = 'v2.1.1';
+$plugin->release   = 'v2.1.2';
