@@ -28,7 +28,7 @@ Seasonal Effects is a **local plugin** for Moodle that displays animated visual 
 ```
 /local/oc_seasonal_animations
 ```
-2. Open `Website Administration` or run:
+2. Open **Site administration → Notifications** or run:
 ```
 php admin/cli/upgrade.php
 ```
@@ -132,10 +132,11 @@ A button for toggling the animation is displayed. Users can disable animations f
 
 ### Season preview
 
-Admin preview of a specific season type:
+Admin preview of a specific season type, also linked from the plugin's settings overview:
 ```
-/local/local_oc_seasonal_animations/preview.php?season=winter_
+/r.php/local_oc_seasonal_animations/preview/winter_
 ```
+On sites with the Moodle router configured, the `/r.php` prefix can be omitted.
 
 Available values: `seasonless_`, `spring_`, `summer_`, `autumn_`, `winter_`
 
